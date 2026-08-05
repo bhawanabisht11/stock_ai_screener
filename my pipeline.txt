@@ -1,0 +1,55 @@
+stock_ai_screener/
+│
+├── app.py
+├── README.md
+├── requirements.txt
+├── .env
+│
+├── broker/
+│   ├── fyers_client.py
+│   └── __init__.py
+│
+├── config/
+│   └── settings.py
+│
+├── dashboard/
+│   └── ui.py
+│
+├── data/
+│   ├── database.py
+│   ├── market_data.py
+│   ├── tick_store.py
+│   └── __init__.py
+│
+├── features/
+│   ├── feature_engineering.py
+│   └── __init__.py
+│
+├── indicators/
+│   ├── technical.py
+│   └── __init__.py
+│
+├── ml/
+│   ├── train.py
+│   ├── predict.py
+│   ├── model.pkl
+│   ├── scaler.pkl
+│   ├── features.pkl
+│   └── __init__.py
+│
+├── screening/
+│   ├── ranker.py
+│   ├── screener.py
+│   └── __init__.py
+│
+├── signals/
+│   ├── crossover.py
+│   └── __init__.py
+│
+├── tests/
+│   ├── test_crossover.py
+│   ├── test_indicators.py
+│   └── test_screener.py
+│
+└── utils/
+    └── logger.py
